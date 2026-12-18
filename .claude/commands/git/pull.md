@@ -11,7 +11,7 @@ argument-hint: [remote 이름]
 
 1. `git status`로 commit하지 않은 변경 사항이 있는지 확인한다.
 2. 변경 사항이 있으면 pull하지 말고 먼저 알려 준다.
-3. `$1`이 있으면 그 remote에서, 없으면 `origin`에서 현재 브랜치를 `git pull`한다.
+3. `$ARGUMENTS`이 있으면 그 remote에서, 없으면 `origin`에서 현재 브랜치를 `git pull`한다.
 4. 새로 받은 commit을 `git log --oneline`으로 보여 준다.
 
 ## 지킬 것
