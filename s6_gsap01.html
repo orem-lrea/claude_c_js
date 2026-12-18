@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GSAP 01 - 기본 예시 템플릿</title>
+    <link rel="stylesheet" href="css/s6_gsap01.css">
+</head>
+<body>
+    <main>
+        <h1>GSAP 기본 예시</h1>
+
+        <!-- 1. to: 현재 상태 → 지정한 상태 -->
+        <section class="demo">
+            <h2>1. gsap.to()</h2>
+            <p>현재 상태에서 지정한 상태로 움직입니다.</p>
+            <div class="stage">
+                <div class="box to-box"></div>
+            </div>
+            <button class="to-play" type="button">실행</button>
+        </section>
+
+        <!-- 2. from: 지정한 상태 → 현재 상태 -->
+        <section class="demo">
+            <h2>2. gsap.from()</h2>
+            <p>지정한 상태에서 시작해 원래 상태로 돌아옵니다.</p>
+            <div class="stage">
+                <div class="box from-box"></div>
+            </div>
+            <button class="from-play" type="button">실행</button>
+        </section>
+
+        <!-- 3. stagger: 여러 요소를 시간차로 실행 -->
+        <section class="demo">
+            <h2>3. stagger</h2>
+            <p>여러 요소가 시간차를 두고 차례로 움직입니다.</p>
+            <div class="stage">
+                <div class="box stagger-box"></div>
+                <div class="box stagger-box"></div>
+                <div class="box stagger-box"></div>
+                <div class="box stagger-box"></div>
+            </div>
+            <button class="stagger-play" type="button">실행</button>
+        </section>
+
+        <!-- 4. timeline: 여러 애니메이션을 순서대로 연결 -->
+        <section class="demo">
+            <h2>4. gsap.timeline()</h2>
+            <p>여러 애니메이션을 이어 붙이고 한꺼번에 제어합니다.</p>
+            <div class="stage">
+                <div class="box timeline-box"></div>
+            </div>
+            <button class="timeline-play" type="button">재생</button>
+            <button class="timeline-pause" type="button">일시정지</button>
+            <button class="timeline-reverse" type="button">되감기</button>
+            <button class="timeline-restart" type="button">처음부터</button>
+        </section>
+
+        <!-- 5. ScrollTrigger: 스크롤 위치에 맞춰 실행 -->
+        <section class="scroll-demo">
+            <h2>5. ScrollTrigger</h2>
+            <p>화면이 고정된 동안 스크롤한 만큼 움직입니다.</p>
+            <div class="stage">
+                <div class="box scroll-box"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>예시가 끝났습니다.</p>
+    </footer>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="js/s6_gsap01.js"></script>
+</html>

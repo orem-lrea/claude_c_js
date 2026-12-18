@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>이벤트 페이지 03 - 스크롤 영상 배너</title>
+    <link rel="stylesheet" href="css/s5_event03.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="logo" href="#hero">Noel Film</a>
+        <nav class="site-nav" aria-label="주요 메뉴">
+            <a href="#story">이야기</a>
+            <a href="#scenes">장면</a>
+        </nav>
+        <button class="video-toggle" type="button">영상 정지</button>
+    </header>
+
+    <main>
+        <!-- 1. 메인 영상 배너 -->
+        <section class="hero" id="hero">
+            <video class="hero-video" src="assets/s5_event01/christmas.mp4" muted loop playsinline preload="auto" aria-hidden="true"></video>
+            <h1 class="hero-title">겨울밤을 담은<br>세 편의 영상</h1>
+        </section>
+
+        <!-- 2. 스크롤 확대 배너: 바깥 section의 높이만큼 스크롤하는 동안 안쪽 stage가 화면에 고정됩니다 -->
+        <section class="expand" id="story">
+            <div class="expand-stage">
+                <h2 class="expand-title">달빛을 따라,<br>썰매가 떠납니다</h2>
+                <div class="expand-box">
+                    <video class="expand-video" src="assets/s5_event02/santa_sleigh.mp4" muted loop playsinline preload="metadata" aria-hidden="true"></video>
+                </div>
+                <div class="expand-text">
+                    <p class="expand-lead">일 년에 단 하룻밤</p>
+                    <p>눈 덮인 숲 위로 보름달이 떠오르면<br>순록들이 하늘을 가로질러 달리기 시작합니다.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. 전환 배너: 기본 배경은 마을 영상이고, 항목에 마우스를 올리거나 포커스하면 같은 순서의 영상으로 바뀝니다 -->
+        <section class="scenes" id="scenes">
+            <video class="scenes-background" src="assets/s5_event03/christmas_village.mp4" muted loop playsinline preload="metadata" aria-hidden="true"></video>
+            <video class="scene-video"src="assets/s5_event01/christmas.mp4" muted loop playsinline preload="metadata" aria-hidden="true"></video>
+            <video class="scene-video" src="assets/s5_event02/santa_sleigh.mp4" muted loop playsinline preload="metadata" aria-hidden="true"></video>
+            <video class="scene-video" src="assets/s5_event01/Merry_Christmas_3s.mp4" muted loop playsinline preload="metadata" aria-hidden="true"></video>
+
+            <h2 class="scenes-title">장면 고르기</h2>
+            <div class="scene-list">
+                <button class="scene-item" type="button" aria-pressed="false">
+                    <span class="scene-name">유리 새 장식</span>
+                    <span class="scene-desc">트리 불빛 앞에서 천천히 도는 작은 새 한 마리.</span>
+                </button>
+                <button class="scene-item" type="button" aria-pressed="false">
+                    <span class="scene-name">보름달과 썰매</span>
+                    <span class="scene-desc">커다란 달을 배경으로 지나가는 산타와 순록.</span>
+                </button>
+                <button class="scene-item" type="button" aria-pressed="false">
+                    <span class="scene-name">눈밭의 트리</span>
+                    <span class="scene-desc">빈 눈밭에서 트리가 자라고 전구가 켜지는 3초.</span>
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Noel Film은 화면 구현 연습용 가상 브랜드입니다.</p>
+    </footer>
+</body>
+<script src="js/s5_event03.js"></script>
+</html>

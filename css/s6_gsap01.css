@@ -1,0 +1,76 @@
+body {
+    margin: 0;
+    background: #f5f6f4;
+    color: #1d2420;
+    font-family: Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+    line-height: 1.6;
+    word-break: keep-all;
+}
+
+main,
+footer {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.demo {
+    margin-bottom: 72px;
+}
+
+.stage {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    box-sizing: border-box;
+    height: 200px;
+    margin: 16px 0;
+    padding: 0 20px;
+    border-radius: 12px;
+    background: #fff;
+    overflow: hidden;
+}
+
+.box {
+    flex-shrink: 0;
+    width: 56px;
+    height: 56px;
+    border-radius: 8px;
+    background: #0a8f4d;
+}
+
+button {
+    padding: 8px 18px;
+    border: 1px solid #1d2420;
+    border-radius: 8px;
+    background: none;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d2420;
+    color: #fff;
+}
+
+button:focus-visible {
+    outline: 3px solid #0a8f4d;
+    outline-offset: 3px;
+}
+
+.scroll-demo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.scroll-demo h2,
+.scroll-demo p {
+    margin: 0;
+}
+
+footer {
+    min-height: 40vh;
+}

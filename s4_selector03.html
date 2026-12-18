@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>우리WON모바일 메인 클론 코딩</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="stylesheet" href="css/s4_selector03.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-inner">
+            <a href="#" class="logo">
+                <img src="assets/logo.png" alt="우리WON모바일">
+            </a>
+
+            <nav class="gnb">
+                <ul class="gnb-list"></ul>
+            </nav>
+            <div class="util">
+                <button class="util-btn search-btn" type="button">
+                    <img class="search" src="assets/search.svg" alt="검색">
+                </button>
+                <button class="util-btn user-btn" type="button">
+                    <img src="assets/user.svg" alt="마이페이지">
+                </button>
+                <button class="util-btn menu-btn" type="button">
+                    <span class="menu-line"></span>
+                    <span class="menu-line"></span>
+                    <span class="menu-line"></span>
+                </button>
+                <a href="#" class="login-btn">로그인</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 검색 토글 레이어: 헤더 바로 아래 위치, 배경 50% 어둡게 -->
+    <div class="search-layer">
+        <div class="search-dim"></div>
+        <div class="search-panel">
+            <div class="search-inner">
+                <div class="search-bar">
+                    <input class="search-input" type="text" placeholder="메뉴, 요금제 등을 검색해 보세요">
+                    <button class="search-submit" type="button">
+                        <img src="assets/search.svg" alt="검색">
+                    </button>
+                </div>
+
+                <button class="search-close" type="button" aria-label="닫기">
+                    <span class="close-line"></span>
+                    <span class="close-line"></span>
+                </button>
+
+                <div class="search-card">
+                    <section class="search-sec">
+                        <div class="sec-head">
+                            <h3 class="sec-title">최근 검색어</h3>
+                            <button class="sec-action" type="button">자동저장 끄기</button>
+                        </div>
+                        <p class="sec-empty">최근 검색한 내역이 없습니다.</p>
+                    </section>
+
+                    <section class="search-sec">
+                        <div class="sec-head">
+                            <h3 class="sec-title">인기 검색어</h3>
+                            <span class="sec-date">2026.12.14 기준</span>
+                        </div>
+                        <ol class="popular-list">
+                            <li class="popular-item"><span class="rank">1</span>로밍</li>
+                            <li class="popular-item"><span class="rank">4</span>이벤트</li>
+                            <li class="popular-item"><span class="rank">2</span>쿠폰</li>
+                            <li class="popular-item"><span class="rank">5</span>꿀머니</li>
+                            <li class="popular-item"><span class="rank">3</span>유심</li>
+                        </ol>
+                    </section>
+
+                    <section class="search-sec">
+                        <div class="sec-head">
+                            <h3 class="sec-title">추천 검색어</h3>
+                        </div>
+                        <ul class="chip-list">
+                            <li class="chip">유심 신청</li>
+                            <li class="chip">이벤트</li>
+                            <li class="chip">나만의 요금제 찾기</li>
+                            <li class="chip">친구추천</li>
+                            <li class="chip">친구결합</li>
+                        </ul>
+                    </section>
+
+                    <a href="#" class="chatbot-link">
+                        <span class="chatbot-avatar"></span>
+                        <span class="chatbot-text"><strong>챗봇</strong>에게 물어보세요!</span>
+                        <span class="chatbot-arrow"></span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="main">
+        <div class="container main-inner">
+            <section class="main-left">
+                <div class="banner">
+                    <div class="swiper banner-swiper">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <img class="banner-img" src="https://www.wooriwonmobile.com/bizfile/mvo/MW/ADM/FILE/IMAGE/banner/5ef25e0b-44e1-4f65-bd7b-e85160dbe1f9.jpg" alt="메인 빅배너 12월 스팟">
+                            </div>
+                            <div class="swiper-slide">
+                                <img class="banner-img" src="https://www.wooriwonmobile.com/bizfile/mvo/MW/ADM/FILE/IMAGE/banner/ac1797e3-950b-4e8b-a181-7c4d070e7551.jpg" alt="12월 메인 빅배너 데이터쉐어링">
+                            </div>
+                            <div class="swiper-slide">
+                                <img class="banner-img" src="https://www.wooriwonmobile.com/bizfile/mvo/MW/ADM/FILE/IMAGE/banner/b93050d8-90e1-480b-bc98-8a28339f1283.jpg" alt="12월 메인 빅배너 혜택 요금제">
+                            </div>
+                            <div class="swiper-slide">
+                                <img class="banner-img" src="https://www.wooriwonmobile.com/bizfile/mvo/MW/ADM/FILE/IMAGE/banner/43a33f7a-e2cf-4459-88ea-24cd65eefeab.jpg" alt="12월 메인 빅배너 삼성 통합">
+                            </div>
+                            <div class="swiper-slide">
+                                <img class="banner-img" src="https://www.wooriwonmobile.com/bizfile/mvo/MW/ADM/FILE/IMAGE/banner/dc777955-54eb-444b-a839-8ad199be173a.jpg" alt="12월 메인 빅배너 사장님">
+                            </div>
+                            <div class="swiper-slide">
+                                <img class="banner-img" src="https://www.wooriwonmobile.com/bizfile/mvo/MW/ADM/FILE/IMAGE/banner/e888deef-7fc2-43c9-8af2-55138d6840ad.jpg" alt="12월 메인 빅배너 라스트찬스">
+                            </div>
+                            <div class="swiper-slide">
+                                <img class="banner-img" src="https://www.wooriwonmobile.com/bizfile/mvo/MW/ADM/FILE/IMAGE/banner/754e7c80-78fb-460b-b562-240d548759cf.jpg" alt="메인 빅배너 더블쿠폰 전용관">
+                            </div>
+                            <div class="swiper-slide">
+                                <img class="banner-img" src="https://www.wooriwonmobile.com/bizfile/mvo/MW/ADM/FILE/IMAGE/banner/675fd4e3-4e40-4b68-b58f-cb276d78c587.jpg" alt="11월 메인 빅배너 원셀럽">
+                            </div>
+                            <div class="swiper-slide">
+                                <img class="banner-img" src="https://www.wooriwonmobile.com/bizfile/mvo/MW/ADM/FILE/IMAGE/banner/c7ba14c5-7ba9-474d-bfbc-3f4eebd83d4f.jpg" alt="12월 메인 빅배너 친구추천">
+                            </div>
+                            <div class="swiper-slide">
+                                <img class="banner-img" src="https://www.wooriwonmobile.com/bizfile/mvo/MW/ADM/FILE/IMAGE/banner/f80e5958-0443-4970-abe4-19fe02629b76.jpg" alt="카카오페이손해보험 휴대폰보험 제휴 이벤트">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="banner-controls">
+                        <div class="banner-pager">
+                            <button class="banner-prev swiper-button-prev" type="button" aria-label="이전 배너">
+                                <span class="chev chev-left"></span>
+                            </button>
+                            <div class="banner-count swiper-pagination"></div>
+                            <button class="banner-next swiper-button-next" type="button" aria-label="다음 배너">
+                                <span class="chev chev-right"></span>
+                            </button>
+                        </div>
+                        <button class="banner-pause" type="button" aria-label="자동재생 일시정지">
+                            <span class="pause-bar"></span>
+                            <span class="pause-bar"></span>
+                        </button>
+                    </div>
+                </div>
+
+                <h2 class="section-title">
+                    2026 라스트 찬스! <strong>데이터 쉐어링 출시</strong> ✌️ 🔥
+                </h2>
+
+                <div class="tab-wrap">
+                    <ul class="tab-list"></ul>
+                    <button class="tab-next" type="button" aria-label="다음 탭">
+                        <span class="tab-arrow"></span>
+                    </button>
+                </div>
+
+                <div class="plan-card">
+                    <ul class="plan-list"></ul>
+                </div>
+
+                <button class="plan-more" type="button">전체 요금제 보기</button>
+
+                <!-- 서비스 소개 카드 -->
+                <section class="sv-section">
+                    <h2 class="sv-heading">우리WON 모바일의 <strong>서비스를 한눈에 봐요</strong> 🔍</h2>
+                    <ul class="sv-cards">
+                        <li class="sv-card sv-navy">
+                            <p class="sv-title">WON데이터 쿠폰</p>
+                            <p class="sv-desc">혼자서도 데이터 혜택<br>최대 20GB 추가</p>
+                            <img class="sv-img" src="https://www.wooriwonmobile.com/bizfile/mvo/MW/ADM/FILE/IMAGE/screen/content/db240bfa-489e-4d92-b1ae-935ce88799a0.png" alt="WON데이터 쿠폰">
+                        </li>
+                        <li class="sv-card sv-yellow">
+                            <p class="sv-title">휴대폰 보험</p>
+                            <p class="sv-desc">갑작스러운 파손도<br>걱정 없이!</p>
+                            <img class="sv-img" src="https://www.wooriwonmobile.com/bizfile/mvo/MW/ADM/FILE/IMAGE/screen/content/ffaae175-b8d6-4ed2-aea6-6012d1125c27.png" alt="휴대폰 보험">
+                        </li>
+                        <li class="sv-card sv-sky">
+                            <p class="sv-title">친구 결합</p>
+                            <p class="sv-desc">친구랑 결합하고<br>데이터 20GB 더!</p>
+                            <img class="sv-img" src="https://www.wooriwonmobile.com/bizfile/mvo/MW/ADM/FILE/IMAGE/screen/content/5e1cadd8-5178-41c1-925a-313b5671c417.png" alt="친구결합">
+                        </li>
+                        <li class="sv-card sv-purple">
+                            <p class="sv-title">제휴카드</p>
+                            <p class="sv-desc">월 최대 25,000원 할인!<br>전용 혜택 카드</p>
+                            <img class="sv-img" src="https://www.wooriwonmobile.com/bizfile/mvo/MW/ADM/FILE/IMAGE/screen/content/df7aaaaa-8196-46a4-b666-2699c55d439d.png" alt="제휴카드">
+                        </li>
+                    </ul>
+                </section>
+
+                <!-- 고객 후기 -->
+                <section class="review-section">
+                    <h2 class="sv-heading">사용자들의 생생한 <strong>요금제 고객 후기</strong> 💬</h2>
+                    <div class="review-card">
+                        <div class="review-left">
+                            <p class="review-plan">우리WON 청년드림 71GB+</p>
+                            <button class="review-more" type="button">전체 고객 후기 보러가기</button>
+                        </div>
+                        <div class="review-right">
+                            <div class="review-main review-swiper swiper">
+                                <div class="swiper-wrapper">
+                                    <div class="swiper-slide review-slide">
+                                        <div class="review-bubble">
+                                            <p class="review-text">가입할때 추천인 코드 입력하고 만원 받아가요~ GCGTMVVF</p>
+                                            <p class="review-rating">
+                                                <span class="review-star">★</span> 5
+                                                <span class="review-user">h**oka*a</span>
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="swiper-slide review-slide">
+                                        <div class="review-bubble">
+                                            <p class="review-text">더미 후기 내용입니다. 요금제 가입 과정이 간편했어요.</p>
+                                            <p class="review-rating">
+                                                <span class="review-star">★</span> 5
+                                                <span class="review-user">d**mo*1</span>
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="swiper-slide review-slide">
+                                        <div class="review-bubble">
+                                            <p class="review-text">더미 후기 내용입니다. 데이터 쉐어링이 편리합니다.</p>
+                                            <p class="review-rating">
+                                                <span class="review-star">★</span> 4
+                                                <span class="review-user">d**mo*2</span>
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="swiper-slide review-slide">
+                                        <div class="review-bubble">
+                                            <p class="review-text">더미 후기 내용입니다. 혜택이 많아서 만족합니다.</p>
+                                            <p class="review-rating">
+                                                <span class="review-star">★</span> 5
+                                                <span class="review-user">d**mo*3</span>
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="swiper-slide review-slide">
+                                        <div class="review-bubble">
+                                            <p class="review-text">더미 후기 내용입니다. 쿠폰이 자주 나와서 좋아요.</p>
+                                            <p class="review-rating">
+                                                <span class="review-star">★</span> 4
+                                                <span class="review-user">d**mo*4</span>
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="review-dots"></div>
+                        </div>
+                        <button class="review-prev swiper-button-prev" type="button" aria-label="이전 후기"><span class="chev chev-left"></span></button>
+                        <button class="review-next swiper-button-next" type="button" aria-label="다음 후기"><span class="chev chev-right"></span></button>
+                    </div>
+                </section>
+
+                <!-- 최신 소식 -->
+                <section class="notice-section">
+                    <div class="notice-head">
+                        <h2 class="sv-heading">우리WON모바일의 <strong>따끈한 최신 소식이에요</strong> 📢</h2>
+                        <a href="#" class="notice-more">더보기 <span class="chev chev-right chev-small"></span></a>
+                    </div>
+                    <ul class="notice-list">
+                        <li class="notice-item">
+                            <span class="notice-new">N</span>
+                            <span class="notice-title">운전면허증을 통한 가입신청 일시 중단 안내(12/10 목요일, 19시~익일 02시)</span>
+                            <span class="notice-date">2026.12.08</span>
+                        </li>
+                        <li class="notice-item">
+                            <span class="notice-new">N</span>
+                            <span class="notice-title">시스템 점검으로 인한 홈페이지 이용 일시 중단 안내</span>
+                            <span class="notice-date">2026.12.08</span>
+                        </li>
+                        <li class="notice-item">
+                            <span class="notice-title">가입제한서비스 기본 제공 시행 안내문</span>
+                            <span class="notice-date">2026.11.18</span>
+                        </li>
+                    </ul>
+                </section>
+
+                <!-- 고객지원 -->
+                <section class="support-section">
+                    <h2 class="sv-heading">다양한 고객지원! <strong>서비스를 이용해보세요</strong> ❤️</h2>
+                    <div class="support-grid">
+                        <div class="support-call">
+                            <h3 class="support-title">전화 상담</h3>
+                            <p class="support-desc">상담사와 전화로 빠르게<br>문제를 해결해요!</p>
+                            <p class="support-time">상담 가능 시간: 평일 09:00~18:00</p>
+                            <div class="support-num">
+                                <span>우리WON모바일 가입자 (무료)</span>
+                                <strong>114</strong>
+                            </div>
+                            <div class="support-num">
+                                <span>신청/개통 문의 (유료)</span>
+                                <strong>1544-1000</strong>
+                            </div>
+                        </div>
+                        <div class="support-side">
+                            <div class="support-chat">
+                                <div>
+                                    <h3 class="support-title">챗봇 상담</h3>
+                                    <p class="support-desc">챗봇으로 간편하게, 궁금증을 해결해요!</p>
+                                </div>
+                                <span class="support-chat-img"></span>
+                            </div>
+                            <ul class="support-links">
+                                <li class="support-link"><a href="#">서비스 소개</a></li>
+                                <li class="support-link"><a href="#">이용자 피해 예방센터</a></li>
+                                <li class="support-link"><a href="#">서비스 센터찾기</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+            </section>
+
+            <aside class="main-right">
+                <ul class="quick-menu"></ul>
+
+                <div class="promo-cards">
+                    <a href="#" class="promo-card">
+                        <p class="card-sub">먼저 가입 신청부터!</p>
+                        <p class="card-title">가입 신청하기</p>
+                        <img class="card-icon" src="https://www.wooriwonmobile.com/static/media/pc_main_myinfo.2bdad8fed8d8c8222ebf.png" alt="">
+                    </a>
+                    <a href="#" class="promo-card">
+                        <p class="card-sub">신청을 완료했다면?</p>
+                        <p class="card-title">셀프 개통하기</p>
+                        <img class="card-icon" src="https://www.wooriwonmobile.com/static/media/pc_main_check.04b41211210f89a8c556.png" alt="">
+                    </a>
+                </div>
+
+                <a href="#" class="help-banner">
+                    <span class="help-avatar"></span>
+                    <span class="help-text">고객님, 가입/개통이 헷갈리시나요?</span>
+                    <span class="help-arrow"></span>
+                </a>
+            </aside>
+        </div>
+    </main>
+
+    <!-- 푸터 (전체 폭) -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-top">
+                <div class="footer-left">
+                    <img class="footer-logo" src="assets/logo.png" alt="우리WON모바일">
+                    <ul class="footer-menu">
+                        <li class="footer-menu-item is-strong"><a href="#">이용약관</a></li>
+                        <li class="footer-menu-item is-strong"><a href="#">개인정보처리방침</a></li>
+                        <li class="footer-menu-item"><a href="#">명의도용방지서비스</a></li>
+                        <li class="footer-menu-item"><a href="#">이용자피해예방</a></li>
+                        <li class="footer-menu-item"><a href="#">불법스팸대응센터</a></li>
+                        <li class="footer-menu-item"><a href="#">서비스 이용가능 지역</a></li>
+                    </ul>
+                    <p class="footer-cs">고객센터 운영시간: 평일 09시-18시</p>
+                    <p class="footer-cs">
+                        <span class="footer-blue">114</span> (우리WON모바일 가입자 무료)
+                        <span class="footer-blue">1544-1000</span> (유료)
+                    </p>
+                    <p class="footer-company"><strong>(주) 우리은행</strong></p>
+                    <p class="footer-info">
+                        대표자: 정진완 | 사업자등록번호: 201-81-02819 | 주소: 서울특별시 중구 소공로48 우리금융디지털타워 (주)우리은행 | 통신판매신고: 제2010-서울 중구-0642호
+                        <a href="#" class="footer-biz-link">사업자 정보 확인</a>
+                    </p>
+                    <p class="footer-copy">ⓒ Woori Bank. All Rights Reserved.</p>
+                </div>
+                <div class="footer-right">
+                    <button class="family-btn" type="button">
+                        패밀리 사이트
+                        <span class="family-plus"></span>
+                    </button>
+                    <div class="footer-marks">
+                        <img class="mark-img" src="https://www.wooriwonmobile.com/static/media/WA_Mark_img.92ed2783923d5a99500b.png" alt="WA(WEB접근성) 품질인증 마크">
+                        <img class="mark-img" src="https://www.wooriwonmobile.com/static/media/ISMS_Mark_img.e031efb9cdd6c6e8f136.png" alt="정보보호 관리체계 인증 ISMS">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 플로팅 챗봇 버튼 (라이브 사이트 우측 하단 위치) -->
+    <button class="chatbot-float" type="button" aria-label="챗봇 열기">
+        <img src="assets/chatbot_icon.png" alt="챗봇">
+    </button>
+
+    <!-- TOP 버튼: 맨 위로 이동 -->
+    <button class="scroll-top" type="button" aria-label="맨 위로">
+        <span class="scroll-arrow"></span>
+    </button>
+
+    <!-- 챗봇 팝업: 챗봇 아이콘 클릭 시 표시 -->
+    <div class="chat-popup">
+        <div class="chat-head">
+            <div class="chat-head-text">
+                <p class="chat-title">AI챗봇과 대화중</p>
+                <p class="chat-date">2026.12.14</p>
+            </div>
+            <button class="chat-close" type="button" aria-label="닫기">
+                <span class="close-line"></span>
+                <span class="close-line"></span>
+            </button>
+        </div>
+
+        <div class="chat-body">
+            <div class="chat-greeting">
+                <p class="chat-bubble">
+                    <strong>고객님, 안녕하세요!</strong><br>
+                    궁금한 내용을 챗봇에게 말씀해주세요.
+                </p>
+            </div>
+
+            <ul class="chat-category">
+                <li class="chat-category-item">가입/번호이동</li>
+                <li class="chat-category-item">요금납부</li>
+                <li class="chat-category-item">유심관리</li>
+                <li class="chat-category-item">로밍</li>
+                <li class="chat-category-item">부가서비스</li>
+                <li class="chat-category-item">요금제</li>
+                <li class="chat-category-item">혜택</li>
+            </ul>
+
+            <section class="chat-section">
+                <h3 class="chat-sec-title">요즘 이 질문을 많이 해요.</h3>
+                <ul class="chat-question-list">
+                    <li class="chat-question">유심 구입 가능한가요?</li>
+                    <li class="chat-question">셀프 개통 방법 알려주세요!</li>
+                    <li class="chat-question">어떤 경우에 가입이 제한되나요?</li>
+                    <li class="chat-question">요금제를 추천해 주세요</li>
+                </ul>
+            </section>
+
+        </div>
+
+        <div class="chat-input-wrap">
+            <input class="chat-input" type="text" placeholder="궁금한 내용을 입력하세요.">
+        </div>
+    </div>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="js/s4_selector03.js"></script>
+</html>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+    <rect x="0" y="0" width="400" height="400" fill="#14143a" />
+    <rect x="44" y="34" width="312" height="332" fill="#34507a" />
+    <rect x="56" y="46" width="288" height="308" fill="#1d2352" />
+    <circle cx="88" cy="84" r="4" fill="#ffffff" opacity="0.8" />
+    <circle cx="130" cy="310" r="4" fill="#ffffff" opacity="0.8" />
+    <circle cx="310" cy="92" r="4" fill="#ffffff" opacity="0.8" />
+    <circle cx="320" cy="290" r="5" fill="#ffffff" opacity="0.8" />
+    <circle cx="90" cy="240" r="3" fill="#ffffff" opacity="0.8" />
+    <circle cx="280" cy="330" r="3" fill="#ffffff" opacity="0.8" />
+    <circle cx="230" cy="66" r="3" fill="#ffffff" opacity="0.8" />
+    <path d="M200 46V354M56 200H344" fill="none" stroke="#34507a" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+    <radialGradient id="g"><stop offset="0" stop-color="#fbe27a" stop-opacity="0.8" /><stop offset="1" stop-color="#fbe27a" stop-opacity="0" /></radialGradient>
+    <circle cx="200" cy="204" r="196" fill="url(#g)" />
+    <path d="M200 0V90" fill="none" stroke="#f3f5ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M200 204L174.8,151.7L200,72Z" fill="#fff3bd" />
+    <path d="M200 204L200,72L225.2,151.7Z" fill="#f3c658" />
+    <path d="M200 204L225.2,151.7L303.2,121.7Z" fill="#fff3bd" />
+    <path d="M200 204L303.2,121.7L256.5,191.1Z" fill="#f3c658" />
+    <path d="M200 204L256.5,191.1L328.7,233.4Z" fill="#fff3bd" />
+    <path d="M200 204L328.7,233.4L245.3,240.2Z" fill="#f3c658" />
+    <path d="M200 204L245.3,240.2L257.3,322.9Z" fill="#fff3bd" />
+    <path d="M200 204L257.3,322.9L200,262Z" fill="#f3c658" />
+    <path d="M200 204L200,262L142.7,322.9Z" fill="#fff3bd" />
+    <path d="M200 204L142.7,322.9L154.7,240.2Z" fill="#f3c658" />
+    <path d="M200 204L154.7,240.2L71.3,233.4Z" fill="#fff3bd" />
+    <path d="M200 204L71.3,233.4L143.5,191.1Z" fill="#f3c658" />
+    <path d="M200 204L143.5,191.1L96.8,121.7Z" fill="#fff3bd" />
+    <path d="M200 204L96.8,121.7L174.8,151.7Z" fill="#f3c658" />
+    <path d="M200 204L185.2,173.4L200,142Z" fill="#fbe27a" />
+    <path d="M200 204L200,142L214.8,173.4Z" fill="#e9ae45" />
+    <path d="M200 204L214.8,173.4L248.5,165.3Z" fill="#fbe27a" />
+    <path d="M200 204L248.5,165.3L233.1,196.4Z" fill="#e9ae45" />
+    <path d="M200 204L233.1,196.4L260.4,217.8Z" fill="#fbe27a" />
+    <path d="M200 204L260.4,217.8L226.6,225.2Z" fill="#e9ae45" />
+    <path d="M200 204L226.6,225.2L226.9,259.9Z" fill="#fbe27a" />
+    <path d="M200 204L226.9,259.9L200,238Z" fill="#e9ae45" />
+    <path d="M200 204L200,238L173.1,259.9Z" fill="#fbe27a" />
+    <path d="M200 204L173.1,259.9L173.4,225.2Z" fill="#e9ae45" />
+    <path d="M200 204L173.4,225.2L139.6,217.8Z" fill="#fbe27a" />
+    <path d="M200 204L139.6,217.8L166.9,196.4Z" fill="#e9ae45" />
+    <path d="M200 204L166.9,196.4L151.5,165.3Z" fill="#fbe27a" />
+    <path d="M200 204L151.5,165.3L185.2,173.4Z" fill="#e9ae45" />
+    <circle cx="200" cy="204" r="9" fill="#ffffff" />
+    <path d="M0 366H400V400H0Z" fill="#f3f5ff" />
+</svg>

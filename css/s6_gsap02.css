@@ -1,0 +1,136 @@
+body {
+    margin: 0;
+    background: #f5f6f4;
+    color: #1d2420;
+    font-family: Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+    line-height: 1.6;
+    word-break: keep-all;
+}
+
+h1,
+h2,
+p {
+    margin: 0;
+}
+
+/* 1. 진행률 바 */
+.progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 10;
+    width: 100%;
+    height: 6px;
+    background: #e2572b;
+    transform-origin: left;
+}
+
+.intro,
+.story {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    box-sizing: border-box;
+    min-height: 100vh;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+/* 2. 고정 + 타임라인 + 스냅 */
+.story {
+    background: #fff;
+}
+
+.story-shape {
+    width: 120px;
+    height: 120px;
+    margin: 80px auto;
+    border-radius: 50%;
+    background: #0a8f4d;
+}
+
+/* 문구 세 개를 같은 자리에 겹쳐 둡니다 */
+.story-texts {
+    display: grid;
+    font-size: 20px;
+}
+
+.story-text {
+    grid-area: 1 / 1;
+}
+
+/* 3. 가로 스크롤 */
+.horizontal {
+    overflow: hidden;
+}
+
+.track {
+    display: flex;
+    width: max-content;
+}
+
+.panel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 80vw;
+    height: 100vh;
+    background: #0a8f4d;
+    color: #fff;
+}
+
+.panel:nth-child(even) {
+    background: #1d2420;
+}
+
+.panel-title {
+    font-size: clamp(28px, 5vw, 64px);
+}
+
+/* 4. batch */
+.cards {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 120px 20px;
+}
+
+.card-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin: 32px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 240px;
+    border-radius: 12px;
+    background: #fff;
+}
+
+@media (max-width: 600px) {
+    .card-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* 동작 줄이기 설정에서는 JS 애니메이션이 꺼지므로, 내용을 모두 펼쳐서 보여줍니다 */
+@media (prefers-reduced-motion: reduce) {
+    .story-text {
+        grid-area: auto;
+    }
+
+    .track {
+        flex-direction: column;
+        width: auto;
+    }
+
+    .panel {
+        width: 100%;
+        height: 50vh;
+    }
+}

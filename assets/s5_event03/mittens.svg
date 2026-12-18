@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+    <rect x="0" y="0" width="400" height="400" fill="#3d7a70" />
+    <circle cx="46" cy="60" r="5" fill="#ffffff" opacity="0.7" />
+    <circle cx="200" cy="130" r="4" fill="#ffffff" opacity="0.7" />
+    <circle cx="350" cy="54" r="5" fill="#ffffff" opacity="0.7" />
+    <circle cx="200" cy="330" r="5" fill="#ffffff" opacity="0.7" />
+    <circle cx="28" cy="200" r="4" fill="#ffffff" opacity="0.7" />
+    <circle cx="374" cy="220" r="4" fill="#ffffff" opacity="0.7" />
+    <circle cx="120" cy="40" r="3" fill="#ffffff" opacity="0.7" />
+    <circle cx="276" cy="40" r="3" fill="#ffffff" opacity="0.7" />
+    <path d="M114 318Q140 384 200 366T286 318" fill="none" stroke="#842c31" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M114 318Q140 384 200 366T286 318" fill="none" stroke="#fbe27a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <g transform="translate(98 192) rotate(-8) scale(0.86 .86)">
+    <path d="M48 60Q58 20 82 18Q104 22 94 48Q84 84 48 104Z" fill="#263c5f" />
+    <path d="M-52 116V-14Q-52 -74 0 -74Q52 -74 52 -14V116Z" fill="#34507a" />
+    <rect x="-60" y="108" width="120" height="42" rx="14" fill="#f3f5ff" />
+    <path d="M-40 118V140M-20 118V140M0 118V140M20 118V140M40 118V140" fill="none" stroke="#a0aad6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M0 4L0 -34M-9.9 -26.3L0 -18L9.9 -26.3M0 4L32.9 -15M21.3 -19.7L19.1 -7L31.2 -2.6M0 4L32.9 23M31.2 10.6L19.1 15L21.3 27.7M0 4L0 42M9.9 34.3L0 26L-9.9 34.3M0 4L-32.9 23M-21.3 27.7L-19.1 15L-31.2 10.6M0 4L-32.9 -15M-31.2 -2.6L-19.1 -7L-21.3 -19.7" fill="none" stroke="#f3f5ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M-44 72l11 -11l11 11l11 -11l11 11l11 -11l11 11l11 -11l11 11" fill="none" stroke="#fbe27a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M-44 90H44" fill="none" stroke="#f3f5ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g transform="translate(302 192) rotate(8) scale(-0.86 .86)">
+    <path d="M48 60Q58 20 82 18Q104 22 94 48Q84 84 48 104Z" fill="#263c5f" />
+    <path d="M-52 116V-14Q-52 -74 0 -74Q52 -74 52 -14V116Z" fill="#34507a" />
+    <rect x="-60" y="108" width="120" height="42" rx="14" fill="#f3f5ff" />
+    <path d="M-40 118V140M-20 118V140M0 118V140M20 118V140M40 118V140" fill="none" stroke="#a0aad6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M0 4L0 -34M-9.9 -26.3L0 -18L9.9 -26.3M0 4L32.9 -15M21.3 -19.7L19.1 -7L31.2 -2.6M0 4L32.9 23M31.2 10.6L19.1 15L21.3 27.7M0 4L0 42M9.9 34.3L0 26L-9.9 34.3M0 4L-32.9 23M-21.3 27.7L-19.1 15L-31.2 10.6M0 4L-32.9 -15M-31.2 -2.6L-19.1 -7L-21.3 -19.7" fill="none" stroke="#f3f5ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M-44 72l11 -11l11 11l11 -11l11 11l11 -11l11 11l11 -11l11 11" fill="none" stroke="#fbe27a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M-44 90H44" fill="none" stroke="#f3f5ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+</svg>

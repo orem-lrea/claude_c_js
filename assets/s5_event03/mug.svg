@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+    <rect x="0" y="0" width="400" height="400" fill="#c3c9ee" />
+    <circle cx="200" cy="180" r="150" fill="#f3f5ff" opacity="0.6" />
+    <rect x="0" y="322" width="400" height="78" fill="#a0aad6" />
+    <ellipse cx="130" cy="338" rx="92" ry="10" fill="#454a86" opacity="0.35" />
+    <ellipse cx="276" cy="358" rx="92" ry="10" fill="#454a86" opacity="0.35" />
+    <path d="M92 168q-14 -20 0 -40t0 -40" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" />
+    <path d="M132 160q-14 -20 0 -40t0 -40" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" />
+    <path d="M250 186q-14 -20 0 -40t0 -40" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" />
+    <path d="M290 178q-14 -20 0 -40t0 -40" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" />
+    <path d="M66 234q-46 -6 -42 34q4 34 46 30" fill="none" stroke="#263c5f" stroke-width="15" stroke-linecap="round" />
+    <path d="M62 200H182V308q0 26 -26 26H88q-26 0 -26 -26Z" fill="#34507a" />
+    <path d="M158 200H182V308q0 26 -26 26h-16q18 -6 18 -30Z" fill="#263c5f" />
+    <ellipse cx="122" cy="200" rx="60" ry="12" fill="#263c5f" />
+    <ellipse cx="122" cy="201" rx="51" ry="8" fill="#5a1626" />
+    <path d="M118 270L118 238M109.7 244.4L118 251.4L126.3 244.4M118 270L145.7 254M136 250L134.1 260.7L144.3 264.4M118 270L145.7 286M144.3 275.6L134.1 279.3L136 290M118 270L118 302M126.3 295.6L118 288.6L109.7 295.6M118 270L90.3 286M100 290L101.9 279.3L91.7 275.6M118 270L90.3 254M91.7 264.4L101.9 260.7L100 250" fill="none" stroke="#f3f5ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M328 256q46 -6 42 34q-4 34 -46 30" fill="none" stroke="#54181c" stroke-width="15" stroke-linecap="round" />
+    <path d="M212 222H332V330q0 26 -26 26H238q-26 0 -26 -26Z" fill="#842c31" />
+    <path d="M308 222H332V330q0 26 -26 26h-16q18 -6 18 -30Z" fill="#54181c" />
+    <ellipse cx="272" cy="222" rx="60" ry="12" fill="#54181c" />
+    <ellipse cx="272" cy="223" rx="51" ry="8" fill="#5a1626" />
+    <path d="M268 292L268 260M259.7 266.4L268 273.4L276.3 266.4M268 292L295.7 276M286 272L284.1 282.7L294.3 286.4M268 292L295.7 308M294.3 297.6L284.1 301.3L286 312M268 292L268 324M276.3 317.6L268 310.6L259.7 317.6M268 292L240.3 308M250 312L251.9 301.3L241.7 297.6M268 292L240.3 276M241.7 286.4L251.9 282.7L250 272" fill="none" stroke="#f3f5ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

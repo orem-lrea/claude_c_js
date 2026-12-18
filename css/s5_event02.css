@@ -1,0 +1,238 @@
+html,
+body {
+    margin: 0;
+    background: #000;
+    font-family: "SF Pro Display", -apple-system, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* 스크롤 영상: 화면에 고정되고, 진행률 100%에 도달하면 천천히 사라져 아래 레이아웃이 드러납니다 */
+.scroll-stage {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background: #000;
+    transition: opacity 1.8s ease, visibility 1.8s;
+}
+
+.scroll-stage.is-done {
+    opacity: 0;
+    visibility: hidden;
+}
+
+.scroll-video {
+    max-width: 100%;
+    max-height: 100vh;
+    object-fit: contain;
+}
+
+.progress-text {
+    position: absolute;
+    left: 50%;
+    bottom: 24px;
+    transform: translateX(-50%);
+    margin: 0;
+    color: #fff;
+    font-size: 16px;
+}
+
+/* 사이트 기준 수치(1440px 뷰포트): 전체 타일 높이 692px, 그리드 타일 높이 580px, 그리드 간격 12px */
+.apple-site {
+    padding-top: 70px;
+    background: linear-gradient(#fff 70px, #f5f5f7 70px);
+    color: #1d1d1f;
+    text-align: center;
+}
+
+.global-nav {
+    display: flex;
+    align-items: center;
+    box-sizing: border-box;
+    height: 44px;
+    background: rgba(255, 255, 255, 0.8);
+    border-bottom: 1px solid #d2d2d7;
+}
+
+.global-nav-list {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    width: 100%;
+    margin: 0;
+    padding: 0 16px;
+    list-style: none;
+    font-size: 12px;
+}
+
+.global-nav-list a {
+    color: #1d1d1f;
+    text-decoration: none;
+}
+
+.tile {
+    position: relative;
+    box-sizing: border-box;
+    overflow: hidden;
+    padding: 0 16px;
+}
+
+.tile-light {
+    background: #f5f5f7;
+}
+
+.tile-dark {
+    background: #000;
+    color: #f5f5f7;
+}
+
+/* 전체 너비 타일: 높이 48vw(=692px @1440) */
+.tile-full {
+    height: 48.06vw;
+    margin-bottom: 12px;
+    padding-top: 56px;
+}
+
+.tile-full > *:not(.tile-image) {
+    position: relative;
+    z-index: 1;
+}
+
+.tile-full .tile-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    object-fit: cover;
+}
+
+.tile-hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding-top: 0;
+    padding-bottom: 63px;
+}
+
+.tile-hero .tile-headline {
+    max-width: 560px;
+    margin: 0 auto;
+}
+
+.tile-headline {
+    margin: 0;
+    font-size: 56px;
+    font-weight: 600;
+    line-height: 1.07;
+}
+
+.tile-subhead {
+    margin: 6px 0 0;
+    font-size: 28px;
+    line-height: 1.2;
+}
+
+.tile-logo {
+    display: block;
+    margin: 0 auto;
+    max-width: 260px;
+}
+
+/* 흰색 로고 PNG를 밝은 타일에서 보이도록 검정 실루엣으로 바꿉니다 */
+.tile-logo-dark {
+    filter: brightness(0);
+}
+
+.tile-ctas {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.button {
+    display: inline-block;
+    box-sizing: border-box;
+    padding: 11px 21px;
+    border: 1px solid #0066cc;
+    border-radius: 980px;
+    background: #0066cc;
+    color: #fff;
+    font-size: 17px;
+    line-height: 20px;
+    text-decoration: none;
+}
+
+.tile-full > .button {
+    margin-top: 15px;
+}
+
+.button-outline {
+    background: transparent;
+    color: #0066cc;
+}
+
+/* 2열 그리드 타일: 높이 40.3vw(=580px @1440), 간격 12px */
+.tile-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    padding: 0 12px 12px;
+}
+
+.tile-grid .tile {
+    height: 40.28vw;
+    padding-top: 53px;
+}
+
+.tile-grid .tile > *:not(.tile-image) {
+    position: relative;
+    z-index: 1;
+}
+
+.tile-grid .tile-headline {
+    font-size: 40px;
+    line-height: 1.1;
+}
+
+.tile-grid .tile-subhead {
+    margin-top: 3px;
+    font-size: 21px;
+}
+
+.tile-grid .tile-ctas {
+    margin-top: 12px;
+}
+
+.tile-grid .button {
+    padding: 7px 15px;
+    font-size: 14px;
+}
+
+.tile-grid .tile-image {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 40.28vw;
+    height: 40.28vw;
+    margin: 0;
+    transform: translateX(-50%);
+    object-fit: contain;
+}
+
+.global-footer {
+    padding: 32px 16px;
+    font-size: 12px;
+    color: #6e6e73;
+}
+
+.global-footer p {
+    margin: 4px 0;
+}

@@ -1,0 +1,28 @@
+{
+  "mcpServers": {
+    "playwright": {
+      "type": "stdio",
+      "command": "cmd",
+      "args": [
+        "/c",
+        "npx",
+        "-y",
+        "@playwright/mcp@latest"
+      ],
+      "env": {}
+    },
+    "swiper": {
+      "type": "http",
+      "url": "https://swiperjs.com/mcp"
+    },
+    "gsap-master": {
+      "command": "cmd",
+      "args": [
+        "/c",
+        "npx",
+        "-y",
+        "@vinhnguyen/gsap-mcp"
+      ]
+    }
+  }
+}

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+    <pattern id="p" width="64" height="64" patternUnits="userSpaceOnUse"><rect x="0" y="0" width="64" height="64" fill="#842c31" /><rect x="0" y="0" width="26" height="64" fill="#54181c" opacity="0.75" /><rect x="0" y="0" width="64" height="26" fill="#54181c" opacity="0.75" /><rect x="42" y="0" width="5" height="64" fill="#fbe27a" /><rect x="0" y="42" width="64" height="5" fill="#fbe27a" /><rect x="11" y="0" width="3" height="64" fill="#f3f5ff" /><rect x="0" y="11" width="64" height="3" fill="#f3f5ff" /></pattern>
+    <rect x="0" y="0" width="400" height="400" fill="#a0aad6" />
+    <circle cx="200" cy="200" r="168" fill="#c3c9ee" opacity="0.6" />
+    <circle cx="40" cy="150" r="5" fill="#ffffff" opacity="0.8" />
+    <circle cx="52" cy="250" r="4" fill="#ffffff" opacity="0.8" />
+    <circle cx="356" cy="160" r="4" fill="#ffffff" opacity="0.8" />
+    <circle cx="362" cy="262" r="5" fill="#ffffff" opacity="0.8" />
+    <circle cx="30" cy="320" r="4" fill="#ffffff" opacity="0.8" />
+    <circle cx="374" cy="340" r="4" fill="#ffffff" opacity="0.8" />
+    <rect x="0" y="372" width="400" height="28" fill="#454a86" />
+    <path d="M104 116H322V276H104Z" fill="#54181c" />
+    <path d="M112 278v22M124 278v22M136 278v22M148 278v22M160 278v22M172 278v22M184 278v22M196 278v22M208 278v22M220 278v22M232 278v22M244 278v22M256 278v22M268 278v22M280 278v22M292 278v22M304 278v22M316 278v22" fill="none" stroke="#fbe27a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="40" y="104" width="320" height="18" rx="9" fill="#b98456" />
+    <rect x="40" y="114" width="320" height="8" rx="4" fill="#96663d" />
+    <circle cx="40" cy="113" r="13" fill="#96663d" />
+    <circle cx="360" cy="113" r="13" fill="#96663d" />
+    <rect x="60" y="113" width="14" height="259" fill="#96663d" />
+    <rect x="326" y="113" width="14" height="259" fill="#96663d" />
+    <path d="M92 330v22M104 330v22M116 330v22M128 330v22M140 330v22M152 330v22M164 330v22M176 330v22M188 330v22M200 330v22M212 330v22M224 330v22M236 330v22M248 330v22M260 330v22M272 330v22M284 330v22M296 330v22" fill="none" stroke="#fbe27a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M84 116Q84 98 102 98H286Q304 98 304 116V332H84Z" fill="url(#p)" />
+    <path d="M84 116Q84 98 102 98H286Q304 98 304 116V124H84Z" fill="#ffffff" opacity="0.2" />
+    <path d="M274 98H286Q304 98 304 116V332H274Z" fill="#14143a" opacity="0.18" />
+    <path d="M138 130Q132 230 140 326M222 130Q230 230 220 326" fill="none" stroke="#14143a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="0.16" />
+</svg>

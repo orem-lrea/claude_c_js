@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GSAP 02 - ScrollTrigger 고급 예시</title>
+    <link rel="stylesheet" href="css/s6_gsap02.css">
+</head>
+<body>
+    <!-- 1. 진행률 바: 페이지 전체 스크롤과 연동 -->
+    <div class="progress" aria-hidden="true"></div>
+
+    <main>
+        <section class="intro">
+            <h1>ScrollTrigger 고급 예시</h1>
+            <p>아래로 스크롤해 보세요. 맨 위의 막대가 페이지 진행률입니다.</p>
+        </section>
+
+        <!-- 2. 고정 + 타임라인 + 스냅 -->
+        <section class="story">
+            <h2>타임라인 고정과 스냅</h2>
+            <div class="story-stage">
+                <div class="story-shape" aria-hidden="true"></div>
+                <div class="story-texts">
+                    <p class="story-text">1단계: 원에서 시작합니다.</p>
+                    <p class="story-text">2단계: 사각형으로 바뀝니다.</p>
+                    <p class="story-text">3단계: 크게 회전하며 끝납니다.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. 가로 스크롤: 세로로 스크롤하면 track이 왼쪽으로 이동 -->
+        <section class="horizontal">
+            <div class="track">
+                <article class="panel">
+                    <h2 class="panel-title">가로 스크롤</h2>
+                </article>
+                <article class="panel">
+                    <h2 class="panel-title">두 번째 패널</h2>
+                </article>
+                <article class="panel">
+                    <h2 class="panel-title">세 번째 패널</h2>
+                </article>
+                <article class="panel">
+                    <h2 class="panel-title">마지막 패널</h2>
+                </article>
+            </div>
+        </section>
+
+        <!-- 4. batch: 함께 화면에 들어온 카드를 묶어서 등장 -->
+        <section class="cards">
+            <h2>ScrollTrigger.batch()</h2>
+            <ul class="card-list">
+                <li class="card">카드 1</li>
+                <li class="card">카드 2</li>
+                <li class="card">카드 3</li>
+                <li class="card">카드 4</li>
+                <li class="card">카드 5</li>
+                <li class="card">카드 6</li>
+                <li class="card">카드 7</li>
+                <li class="card">카드 8</li>
+                <li class="card">카드 9</li>
+            </ul>
+        </section>
+    </main>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="js/s6_gsap02.js"></script>
+</html>
